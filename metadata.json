@@ -1,0 +1,6 @@
+{
+  "name": "College Football Coach: Career Edition",
+  "description": "Deep college football coaching, recruiting, and dynasty simulator ported from antdroidx/CFB-Coach-v1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
